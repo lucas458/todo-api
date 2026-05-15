@@ -39,7 +39,14 @@ Uma API RESTful desenvolvida com Django REST Framework (DRF) para gerenciamento 
 - `PUT/PATCH /api/categories/{id}/` - Atualiza uma categoria.
 - `DELETE /api/categories/{id}/` - Deleta uma categoria.
 
-**Exemplo de Resposta JSON (Categoria):**
+**Exemplo de Payload JSON (POST/PUT):**
+```json
+{
+    "name": "Trabalho"
+}
+```
+
+**Exemplo de Resposta JSON:**
 ```json
 {
     "id": 1,
@@ -57,7 +64,18 @@ Uma API RESTful desenvolvida com Django REST Framework (DRF) para gerenciamento 
 - `DELETE /api/tasks/{id}/` - Deleta uma tarefa.
 - `GET /api/tasks/atrasadas/` - Retorna tarefas com `is_done=False` e `created_at` maior que 7 dias atrás.
 
-**Exemplo de Resposta JSON (Tarefas):**
+**Exemplo de Payload JSON (POST/PUT):**
+```json
+{
+    "title": "Finalizar relatório",
+    "description": "Relatório mensal de vendas",
+    "priority": "alta",
+    "is_done": false,
+    "category": 1
+}
+```
+
+**Exemplo de Resposta JSON:**
 ```json
 {
     "id": 1,
