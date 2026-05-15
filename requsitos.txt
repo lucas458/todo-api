@@ -1,0 +1,26 @@
+Desenvolver o TODO LIST em formato de API com DRF.
+
+e incluir o desafio do fim do slide página 27.
+
+Desafios — sua vez de praticar
+Implemente o projeto Task Manager API completo seguindo este slide. 
+Depois, estenda com as melhorias abaixo:
+01 Adicione um Model Category
+Crie um model Category (id, name) e relacione com Task via
+ForeignKey. Atualize o serializer para mostrar o nome da
+categoria, não só o id.
+
+02 Endpoint de tarefas atrasadas
+Crie uma @action chamada atrasadas que retorne apenas
+tarefas com is_done=False e created_at maior que 7 dias
+atrás. Use timezone.now().
+
+03 Validação de prioridade
+Não permita criar tarefa com priority='alta' se já existem 3
+tarefas com prioridade alta não concluídas. Lance
+ValidationError.
+
+04 Documente sua API
+Crie um README.md no projeto explicando: como rodar,
+endpoints disponíveis, exemplos de payload JSON e códigos
+de status retornados.
